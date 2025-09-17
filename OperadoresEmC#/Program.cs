@@ -1,15 +1,15 @@
 ﻿// Lista de Exercícios – Sintaxe Básica em C#
 // 1 - Soma de 3 notas e mostre a média deles.
-int num1, num2, num3, resultado, media;
+double num1, num2, num3, resultado, media;
 
 Console.WriteLine("Digite a primeira Nota:");
-num1 = Convert.ToInt16(Console.ReadLine());
+num1 = Convert.ToDouble(Console.ReadLine());
 
 Console.WriteLine("Digite a segunda Nota:");
-num2 = Convert.ToInt16(Console.ReadLine());
+num2 = Convert.ToDouble(Console.ReadLine());
 
 Console.WriteLine("Digite a terceira Nota:");
-num3 = Convert.ToInt16(Console.ReadLine());
+num3 = Convert.ToDouble(Console.ReadLine());
 
 resultado = num1 + num2 + num3;
 media = resultado / 3;
